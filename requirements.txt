@@ -1,0 +1,6 @@
+binance-futures-connector
+websockets
+python-dotenv
+requests
+pyTelegramBotAPI
+python-binance
